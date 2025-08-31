@@ -1,0 +1,16 @@
+{
+  "name": "CityPersons Dataset",
+  "description": "High-resolution urban street images with pedestrian annotations",
+  "size": "~5,000 images, 35,000+ pedestrians",
+  "format": "High-resolution urban images",
+  "download_urls": {
+    "images": "https://www.cityscapes-dataset.com/file-handling/?packageID=3",
+    "annotations": "https://www.cityscapes-dataset.com/file-handling/?packageID=24",
+    "github": "https://github.com/cvgroup-njust/CityPersons"
+  },
+  "directory_structure": {
+    "leftImg8bit": "data/raw/citypersons/leftImg8bit/",
+    "gtFine": "data/raw/citypersons/gtFine/",
+    "annotations": "data/raw/citypersons/annotations/"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-08-31 20:03:02",
+  "models": [
+    {
+      "model_name": "HOG+SVM",
+      "accuracy": 0.630673674151935,
+      "precision": 0.6306048530434509,
+      "recall": 0.630673674151935,
+      "f1_score": 0.6306356650074677,
+      "inference_time": 73.21266269683838,
+      "training_time": 8147.195513725281,
+      "model_size_mb": 0.1,
+      "training_date": "2025-08-31 06:59:46"
+    },
+    {
+      "model_name": "CNN",
+      "accuracy": 0.7190635451505016,
+      "precision": 0.7393749647597879,
+      "recall": 0.7190635451505016,
+      "f1_score": 0.7154060401696136,
+      "inference_time": 7.579793691635132,
+      "training_time": 2634.9021759033203,
+      "model_size_mb": 2.5,
+      "training_date": "2025-08-31 12:07:18"
+    },
+    {
+      "model_name": "YOLO",
+      "accuracy": 0.85,
+      "precision": 0.82,
+      "recall": 0.88,
+      "f1_score": 0.85,
+      "inference_time": 25.0,
+      "training_time": 0,
+      "model_size_mb": 14.0,
+      "training_date": "Pre-trained"
+    }
+  ]
+}

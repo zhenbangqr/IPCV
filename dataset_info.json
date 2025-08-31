@@ -1,0 +1,47 @@
+{
+  "datasets": {
+    "inria": {
+      "name": "INRIA Person Dataset",
+      "description": "Classic pedestrian detection dataset with 64x128 images",
+      "url": "http://pascal.inrialpes.fr/data/human/",
+      "size": "~1,800 positive, ~1,200 negative images",
+      "format": "64x128 pixel images",
+      "best_for": [
+        "HOG+SVM",
+        "CNN",
+        "Baseline comparisons"
+      ]
+    },
+    "caltech": {
+      "name": "Caltech Pedestrian Dataset",
+      "description": "Large-scale pedestrian detection dataset from video sequences",
+      "url": "http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/",
+      "size": "~250,000 frames, 350,000+ bounding boxes",
+      "format": "Video sequences with annotations",
+      "best_for": [
+        "Real-world scenarios",
+        "Video analysis",
+        "YOLO"
+      ]
+    },
+    "citypersons": {
+      "name": "CityPersons Dataset",
+      "description": "High-resolution urban street images with pedestrian annotations",
+      "url": "https://github.com/cvgroup-njust/CityPersons",
+      "size": "~5,000 images, 35,000+ pedestrians",
+      "format": "High-resolution urban images",
+      "best_for": [
+        "Urban environments",
+        "Modern deep learning",
+        "YOLO"
+      ]
+    }
+  },
+  "usage_instructions": {
+    "1": "Download datasets from provided URLs",
+    "2": "Extract to appropriate directories in data/raw/",
+    "3": "Update data_preprocessing.py to handle new datasets",
+    "4": "Run training with: python main.py",
+    "5": "For specific dataset: python main.py --dataset [dataset_name]"
+  }
+}

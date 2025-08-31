@@ -1,0 +1,65 @@
+{
+    "ui_settings": {
+        "page_title": "Pedestrian Detection System",
+        "page_icon": "🚶",
+        "layout": "wide",
+        "initial_sidebar_state": "expanded",
+        "theme": {
+            "primaryColor": "#1f77b4",
+            "backgroundColor": "#ffffff",
+            "secondaryBackgroundColor": "#f0f2f6",
+            "textColor": "#262730"
+        }
+    },
+    "models": {
+        "hog_svm": {
+            "display_name": "HOG + SVM",
+            "description": "Traditional computer vision approach using gradient features",
+            "file_path": "data/models/hog_svm_model.joblib",
+            "default_enabled": true
+        },
+        "cnn": {
+            "display_name": "CNN",
+            "description": "Deep learning approach with automatic feature extraction",
+            "file_path": "data/models/cnn_model.pth",
+            "default_enabled": true
+        },
+        "yolo": {
+            "display_name": "YOLO",
+            "description": "State-of-the-art real-time object detection",
+            "file_path": "data/models/yolo_model.pt",
+            "default_enabled": true,
+            "use_pretrained": true
+        }
+    },
+    "detection_settings": {
+        "supported_formats": ["png", "jpg", "jpeg", "bmp", "tiff"],
+        "max_file_size": 10,
+        "confidence_threshold": 0.5,
+        "nms_threshold": 0.4
+    },
+    "visualization": {
+        "colors": {
+            "pedestrian": "#00ff00",
+            "non_pedestrian": "#ff0000",
+            "background": "#000000"
+        },
+        "font_size": 12,
+        "line_thickness": 2
+    },
+    "reports": {
+        "output_dir": "reports",
+        "save_format": "png",
+        "dpi": 300,
+        "include_timestamp": true
+    },
+    "demo": {
+        "sample_images": [
+            "demo_images/pedestrian_1.jpg",
+            "demo_images/pedestrian_2.jpg",
+            "demo_images/non_pedestrian_1.jpg"
+        ],
+        "auto_generate_data": true,
+        "quick_training": true
+    }
+}

@@ -1,0 +1,60 @@
+{
+  "datasets": {
+    "citypersons": {
+      "name": "CityPersons",
+      "accessibility": "\u2b50\u2b50\u2b50\u2b50\u2b50",
+      "size": "Medium (5K images)",
+      "quality": "High",
+      "format": "Modern",
+      "best_for": [
+        "Urban scenarios",
+        "Deep learning",
+        "YOLO"
+      ],
+      "download_ease": "Easy (GitHub + Cityscapes)"
+    },
+    "caltech": {
+      "name": "Caltech Pedestrian",
+      "accessibility": "\u2b50\u2b50\u2b50\u2b50",
+      "size": "Large (250K frames)",
+      "quality": "High",
+      "format": "Video sequences",
+      "best_for": [
+        "Real-world",
+        "Video analysis",
+        "Research"
+      ],
+      "download_ease": "Medium (direct download)"
+    },
+    "widerperson": {
+      "name": "WiderPerson",
+      "accessibility": "\u2b50\u2b50\u2b50\u2b50",
+      "size": "Medium (13K images)",
+      "quality": "Good",
+      "format": "Crowded scenes",
+      "best_for": [
+        "Crowded scenes",
+        "Multiple persons"
+      ],
+      "download_ease": "Easy (direct download)"
+    },
+    "pascal_voc": {
+      "name": "PASCAL VOC",
+      "accessibility": "\u2b50\u2b50\u2b50\u2b50\u2b50",
+      "size": "Medium (20K images)",
+      "quality": "Good",
+      "format": "General object detection",
+      "best_for": [
+        "General detection",
+        "Multiple classes"
+      ],
+      "download_ease": "Easy (direct download)"
+    }
+  },
+  "recommendations": {
+    "beginner": "CityPersons or PASCAL VOC",
+    "intermediate": "Caltech or WiderPerson",
+    "production": "CityPersons",
+    "research": "Caltech"
+  }
+}

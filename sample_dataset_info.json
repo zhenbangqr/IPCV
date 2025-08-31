@@ -1,0 +1,16 @@
+{
+  "dataset_name": "INRIA Sample Dataset",
+  "description": "Small sample dataset for testing pedestrian detection",
+  "format": "64x128 pixel images",
+  "structure": {
+    "train": {
+      "positive": "data/raw/inria/Train/pos/",
+      "negative": "data/raw/inria/Train/neg/"
+    },
+    "test": {
+      "positive": "data/raw/inria/Test/pos/",
+      "negative": "data/raw/inria/Test/neg/"
+    }
+  },
+  "usage": "This is a small sample dataset for testing. For production use, download the full INRIA dataset."
+}
